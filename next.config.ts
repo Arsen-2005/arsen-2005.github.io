@@ -3,7 +3,11 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   images: {
     remotePatterns: [
-      {hostname: "arsen-2005.github.io"}
+      {
+        protocol: "https",
+        hostname: "arsen-2005.github.io",
+        pathname: "/cdn/**"
+      }
     ]
   },
   agentRules: false,
