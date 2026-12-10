@@ -8,7 +8,8 @@ const nextConfig: NextConfig = {
         hostname: "arsen-2005.github.io",
         pathname: "/cdn/**"
       }
-    ]
+    ],
+    unoptimized: true
   },
   agentRules: false,
   experimental: {
@@ -16,7 +17,7 @@ const nextConfig: NextConfig = {
     agentUpgrade: false
   },
   output: "export",
-  trailingSlash: true
+  trailingSlash: true,
 };
  
 export default nextConfig;
