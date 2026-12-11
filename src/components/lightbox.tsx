@@ -34,10 +34,6 @@ export default function Lightbox({images, startIndex, open, onClose, totalImages
 
      const isMobile = useIsMobile("mobile");
 
-     React.useEffect(()=>{
-          console.log(index)
-     },[index])
-
      return (
      <Dialog open={open} onOpenChange={onClose}>
           <DialogContent className="py-3 md:py-6 px-3 md:px-6 flex justify-center items-center bg-background/75 backdrop-blur-md flex-col md:flex-row w-full max-w-7xl max-h-225" showCloseButton={false}>
